@@ -69,7 +69,7 @@
 
   function card(t) {
     var c = el("article", "card");
-    c.id = "tool-" + t.name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    c.id = cardId(t);
 
     var head = el("div", "card-head");
     var h = el("h3");
@@ -135,7 +135,32 @@
     var root = document.getElementById("tool-list");
     root.textContent = "";
     list.forEach(function (t) { root.appendChild(card(t)); });
+    renderTable(list, mode);
   }
+
+  function renderTable(list, mode) {
+    var tb = document.querySelector("#glance tbody");
+    tb.textContent = "";
+    list.forEach(function (t) {
+      var tr = el("tr");
+      var name = el("td", "tname");
+      var a = el("a", null, t.name);
+      a.href = "#" + cardId(t);
+      name.appendChild(a);
+      tr.appendChild(name);
+      var o = el("td", "num overall-cell", t.overall.toFixed(1));
+      tr.appendChild(o);
+      ATTRS.forEach(function (at) { tr.appendChild(el("td", "num", t.ratings[at[0]])); });
+      tr.appendChild(el("td", null, t.costShort));
+      tr.appendChild(el("td", null, t.bestFor));
+      tb.appendChild(tr);
+    });
+    document.querySelectorAll("#glance th[data-sort]").forEach(function (th) {
+      th.classList.toggle("active", th.getAttribute("data-sort") === mode);
+    });
+  }
+
+  function cardId(t) { return "tool-" + t.name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
 
   var sel = document.getElementById("sort");
   var initial = (location.hash.match(/sort=(\w+)/) || [])[1];
@@ -145,6 +170,12 @@
     track("sort-" + sel.value, "Sort: " + sel.value);
   });
   render(sel.value);
+  document.querySelectorAll("#glance th[data-sort]").forEach(function (th) {
+    th.addEventListener("click", function () {
+      sel.value = th.getAttribute("data-sort");
+      sel.dispatchEvent(new Event("change"));
+    });
+  });
 
   // Analytics: count outbound clicks as GoatCounter events (no cookies, no personal data).
   function track(path, title) {

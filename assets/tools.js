@@ -2,6 +2,8 @@
 window.TOOLS = [
   {
     name: "Image2LEGO",
+    costShort: "Free",
+    bestFor: "Free, no account",
     url: "https://image2lego.com/",
     tagline: "Free, no account. Upload an image, get an editable 3D brick model.",
     input: "JPG, PNG or WebP up to 10 MB (up to four images), plus optional text such as a target size.",
@@ -19,6 +21,8 @@ window.TOOLS = [
   },
   {
     name: "Brickoodle",
+    costShort: "~$1.50–4.50/build",
+    bestFor: "PDF manual + Pick a Brick list",
     url: "https://www.brickoodle.com/ai-brick-builder.html",
     tagline: "Photo to 3D build with a printable manual and a LEGO® Pick a Brick list.",
     input: "One photo or a typed idea.",
@@ -36,6 +40,8 @@ window.TOOLS = [
   },
   {
     name: "Lingo Brick",
+    costShort: "Free tier; from $5/mo",
+    bestFor: "Animated guide + PDF",
     url: "https://brick.lingo-bear.com/",
     tagline: "Photo or text to a 3D model with an animated build guide and PDF instructions.",
     input: "A photo of one object, or text. Small, medium or large.",
@@ -53,6 +59,8 @@ window.TOOLS = [
   },
   {
     name: "BricksChat",
+    costShort: "Not listed",
+    bestFor: "Refining by chat",
     url: "https://brickschat.com/",
     tagline: "Chat-based designer. Send a photo or drawing and refine the model in conversation.",
     input: "Photo, drawing or text. Can also build from a photo of bricks you own.",
@@ -70,6 +78,8 @@ window.TOOLS = [
   },
   {
     name: "2nd Brick",
+    costShort: "$25/mo + kit",
+    bestFor: "Kit shipped to you",
     url: "https://2ndbrick.com/ai-set-generator",
     tagline: "Photo or idea to a set of real LEGO® elements, shipped to you as a kit.",
     input: "A photo or a typed idea.",
@@ -87,6 +97,8 @@ window.TOOLS = [
   },
   {
     name: "Brick Quest",
+    costShort: "Free beta",
+    bestFor: "Free small builds",
     url: "https://brick-quest.park-labs.com/en",
     tagline: "Free beta. Photo to 3D design with a step-by-step guide and BrickLink® parts list.",
     input: "One photo. Can also scan your loose bricks to build from your inventory.",
@@ -104,6 +116,8 @@ window.TOOLS = [
   },
   {
     name: "BrickBuilder AI",
+    costShort: "Credits; free self-hosted",
+    bestFor: "Running it yourself",
     url: "https://brickbuilder.ai/image-to-lego",
     tagline: "Image or text to a 3D brick model. Open source, so you can also run it yourself.",
     input: "Text or image (most formats including HEIC, up to 50 MB).",
@@ -117,6 +131,8 @@ window.TOOLS = [
   },
   {
     name: "Zanbrik",
+    costShort: "Free design; ~$10–15 instructions",
+    bestFor: "Try free, pay if you like it",
     url: "https://zanbrik.com/",
     tagline: "Free design from any photo. Pay only if you want the instructions.",
     input: "One image or text. Small (75–125 pieces), medium (125–250), large (250–500) or mosaic.",
@@ -134,6 +150,8 @@ window.TOOLS = [
   },
   {
     name: "Brickalike",
+    costShort: "Free preview; €39.99 files",
+    bestFor: "Scanning real objects",
     url: "https://brickalike.com/photo-to-brick",
     tagline: "Scan a real object with your phone's browser and get a brick model in a minute.",
     input: "In-browser camera scan of a real object, or a 3D file. Paid AI path for single photos.",

@@ -112,3 +112,14 @@ h2 { margin-top: 2.4em; font-size: 1.6rem; }
 .footnotes { font-size: .85rem; color: var(--muted); }
 .footnotes h2 { font-size: 1.1rem; }
 sup a { text-decoration: none; font-weight: 600; }
+.table-scroll { overflow-x: auto; }
+.glance { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.glance th, .glance td { padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.glance td:last-child, .glance td:nth-last-child(2) { white-space: normal; min-width: 140px; }
+.glance th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.glance th[data-sort] { cursor: pointer; }
+.glance th[data-sort]:hover, .glance th.active { color: var(--red-dark); }
+.glance th.active::after { content: " ▼"; }
+.glance .num, .glance th[data-sort] { text-align: center; }
+.glance .overall-cell { font-weight: 700; }
+.glance .tname a { font-weight: 600; color: var(--ink); }
